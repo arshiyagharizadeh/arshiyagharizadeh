@@ -1,67 +1,45 @@
-Hi, I’m Arshiya Gharizadeh 👋
+<h1 align="center">Hi, I'm Arshiya Gharizadeh 👋</h1>
+<h3 align="center">Full-Stack Developer | Web Developer</h3>
 
-Full-Stack Developer | Web Developer
+<p align="center">
+  Based in Frankfurt, Germany 🇩🇪<br>
+  Building modern, responsive, and user-friendly web applications.
+</p>
 
-I’m a passionate Full-Stack Developer based in Frankfurt, Germany, interested in building modern, responsive, and user-friendly web applications.
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
-I enjoy learning new technologies, solving problems, and turning ideas into practical digital solutions.
+---
 
-⸻
+## 🚀 Technologies & Tools
 
-🚀 Technologies & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,nodejs,python,php,git,github,wordpress" />
+</p>
 
-Frontend
+**Frontend:** React.js, Next.js, TypeScript, JavaScript, HTML5 & CSS3
+**Backend:** Node.js, Python, PHP
+**Other:** Git & GitHub, REST APIs, Responsive Web Design, WordPress
 
-* React.js
-* Next.js
-* TypeScript
-* JavaScript
-* HTML5 & CSS3
+---
 
-Backend
+## 📂 Featured Projects
 
-* Node.js
-* Python
-* PHP
+- **[Project Name](PROJECT_LINK)** – One-line description. *(React, Node.js)*
+- **[Project Name](PROJECT_LINK)** – One-line description. *(Next.js, TypeScript)*
 
-Other Skills
+---
 
-* Git & GitHub
-* REST APIs
-* Responsive Web Design
-* WordPress
+## 🎯 Currently
 
-⸻
+- Improving my Full-Stack Development skills
+- Building practical web applications
+- Exploring modern web technologies
+- Looking for remote freelance opportunities and collaborations
 
-🎯 Currently
+---
 
-* Improving my Full-Stack Development skills
-* Building practical web applications
-* Exploring modern web technologies
-* Looking for remote freelance opportunities and collaborations
-
-⸻
-
-🤝 Connect With Me
-
-* LinkedIn: Arshiya Gharizadeh
-* GitHub: @arshiyagharizadeh
-
-⸻
-
-⭐ Always learning. Always building. Always improving.
-
-<!--
-**arshiyagharizadeh/arshiyagharizadeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+⭐ *Always learning. Always building. Always improving.*
 -->
